@@ -1,0 +1,222 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(#0f3d2e, #145a3c);
+}
+
+/* CONTAINER */
+.container {
+    width: 360px;
+    margin: 40px auto;
+    padding: 25px;
+    background-color: #1f6a43;
+    border-radius: 20px;
+}
+
+/* TOPO */
+.topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    color: #e6c96f;
+    margin-bottom: 25px;
+}
+
+/* FORM GROUP (ALINHAMENTO CORRETO) */
+.form-group {
+    margin-bottom: 18px;
+}
+
+/* LABEL */
+.form-group label {
+    display: block;
+    color: #e6c96f;
+    margin-bottom: 6px;
+   
+}
+
+/* INPUT PADRÃO */
+.form-group input,
+.form-group select {
+    width: 100%;
+    height: 45px;
+    padding: 0 12px;
+
+    border-radius: 12px;
+    border: none;
+
+    background-color: #e8d8b5;
+
+ 
+}
+
+.form-group input:hover,
+.form-group select:hover {
+    background-color: #f2e6c9;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    outline: none;
+    box-shadow: 0 0 10px rgba(212, 175, 55, 0.8);
+}
+
+.form-group input,
+.form-group select {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    font-weight: normal;
+    color: #0f3d2e;
+}
+
+/* SELECT NORMAL */
+.form-group select {
+    width: 100%;
+    height: 45px;
+    padding: 0 12px;
+
+    border-radius: 12px;
+    border: none;
+
+    background-color: #e8d8b5;
+    color: #0f3d2e;
+
+
+    cursor: pointer;
+}
+
+/* HOVER */
+.form-group select:hover {
+    background-color: #f2e6c9;
+}
+
+/* QUANDO CLICA */
+.form-group select:focus {
+    outline: none;
+    box-shadow: 0 0 12px rgba(212, 175, 55, 0.9);
+}
+
+/* INPUT COM ÍCONE */
+.input-com-icone {
+    position: relative;
+}
+
+.input-com-icone input {
+    padding-right: 40px;
+}
+
+.input-com-icone i {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #0f3d2e;
+}
+
+/* =========================
+   ÍCONES (CORRIGIDO AQUI)
+========================= */
+.acoes {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-top: 20px;
+}
+
+.acao {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    width: 22%;
+}
+
+.acao:hover .circulo {
+    background-color: #d4af37;
+
+    box-shadow: 0 0 15px rgba(212, 175, 55, 0.9);
+}
+
+.acao:hover i {
+    color: #e8eaea;
+}
+
+/* CÍRCULO */
+
+   .circulo {
+    width: 50px;
+    height: 50px;
+
+    background-color: #e8d8b5;
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-bottom: 6px;
+
+    transition: 0.3s;
+}
+
+/* HOVER */
+.acao:hover .circulo {
+    background-color: #d4af37;
+
+    box-shadow: 0 0 15px rgba(212, 175, 55, 0.8);
+}
+
+.acao:hover i {
+    color: #0f3d2e;
+}
+
+.circulo i {
+    color: #0b0b0b;
+    font-size: 16px;
+}
+
+/* TEXTO DOS ÍCONES */
+.acao p {
+    color: #e6c96f;
+    font-size: 13px;
+    text-align: center;
+}
+
+/* BOTÃO */
+.botao-centro {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.btn-confirmar {
+    width: 70px;
+    height: 70px;
+
+    border-radius: 50%;
+    border: none;
+
+    background-color: #d4af37;
+    color: #0f3d2e;
+
+    font-size: 22px;
+    cursor: pointer;
+
+    /* SOMBRA NORMAL */
+    box-shadow: 0 0 10px rgba(212, 175, 55, 0.4);
+}
+
+/* HOVER (quando passa o mouse) */
+.btn-confirmar:hover {
+    box-shadow: 0 0 25px rgba(212, 175, 55, 0.9);
+    transform: scale(1.05);
+}

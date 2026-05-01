@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerenciamento de Receitas</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="/css/receita.css">
+
+    <!-- Font Awesome (ícones) -->
+    <script src="https://kit.fontawesome.com/8d92fc562d.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+<main class="container">
+
+    <!-- ================= TOPO ================= -->
+    <header class="topo">
+        <h2>Nova Receita</h2>
+        <i class="fa-solid fa-xmark fechar"></i>
+    </header>
+
+
+    <!-- ================= FORMULÁRIO ================= -->
+    <form id="form-receita">
+
+        <!-- ===== CATEGORIA ===== -->
+        <section id="sec-categoria" class="form-group">
+            <label for="categoria">Categoria</label>
+            <select id="categoria" name="categoria">
+                <option value="salario">Salário</option>
+                <option value="freelance">Freelance</option>
+                <option value="presente">Presente</option>
+                <option value="outros">Outros</option>
+            </select>
+        </section>
+
+        
+
+
+        <!-- ===== VALOR ===== -->
+        <section id="sec-valor" class="form-group">
+            <label for="valor">Valor</label>
+            <div class="input-com-icone">
+                <input type="number" id="valor" name="valor" placeholder="R$ 0,00">
+                <i class="fa-solid fa-money-bill"></i>
+            </div>
+        </section>
+
+
+        <!-- ===== DATA ===== -->
+        <section id="sec-data" class="form-group">
+            <label for="data">Data</label>
+            <div class="input-com-icone">
+                <input type="date" id="data" name="data">
+                <i class="fa-solid fa-calendar"></i>
+            </div>
+        </section>
+
+        <!-- ================= AÇÕES (SEPARADAS) ================= -->
+
+        <div class="acoes">
+
+    <div class="acao">
+        <div class="circulo">
+            <i class="fa-solid fa-rotate"></i>
+        </div>
+        <p>Repetir</p>
+    </div>
+
+    <div class="acao">
+        <div class="circulo">
+            <i class="fa-solid fa-pen"></i>
+        </div>
+        <p>Observação</p>
+    </div>
+
+    <div class="acao">
+        <div class="circulo">
+            <i class="fa-solid fa-paperclip"></i>
+        </div>
+        <p>Anexo</p>
+    </div>
+
+    <div class="acao">
+        <div class="circulo">
+            <i class="fa-solid fa-tag"></i>
+        </div>
+        <p>Tags</p>
+    </div>
+
+</div>
+
+
+        <!-- ================= BOTÃO ================= -->
+        <div class="botao-centro">
+            <button type="submit" id="btn-confirmar" class="btn-confirmar">
+                <i class="fa-solid fa-check"></i>
+            </button>
+        </div>
+
+    </form>
+
+</main>
+
+</body>
+</html>
+</html>
